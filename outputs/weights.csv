@@ -1,0 +1,16 @@
+scenario,criterion,weight
+Balanced,landed_cost_eur,0.18400551926416747
+Balanced,lead_time_days,0.1093441202139102
+Balanced,otif_pct,0.31918548449090595
+Balanced,recovery_days,0.31918548449090595
+Balanced,lpi_score,0.06827939154011041
+Cost pressure,landed_cost_eur,0.59207680029181
+Cost pressure,lead_time_days,0.13956879065316888
+Cost pressure,otif_pct,0.13956879065316888
+Cost pressure,recovery_days,0.07967940481342459
+Cost pressure,lpi_score,0.049106213588427566
+Disruption response,landed_cost_eur,0.08967753976267416
+Disruption response,lead_time_days,0.1540354961134671
+Disruption response,otif_pct,0.2534363277742448
+Disruption response,recovery_days,0.4474574475849102
+Disruption response,lpi_score,0.05539318876470378

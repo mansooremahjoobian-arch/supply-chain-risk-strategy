@@ -1,0 +1,6 @@
+supplier,country_code,landed_cost_eur,lead_time_days,otif_pct,recovery_days
+A,AUT,118,5,97,4
+B,DEU,110,7,98,5
+C,CZE,98,6,95,6
+D,HUN,88,9,91,10
+E,SVK,94,5,94,7

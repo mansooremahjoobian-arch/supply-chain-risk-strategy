@@ -1,0 +1,6 @@
+criterion,label,direction,unit,source
+landed_cost_eur,Landed unit cost,cost,EUR per unit,Synthetic supplier quote
+lead_time_days,Expected lead time,cost,days,Synthetic supplier estimate
+otif_pct,On-time in-full delivery,benefit,percent,Synthetic supplier KPI
+recovery_days,Time to recover after disruption,cost,days,Synthetic scenario estimate
+lpi_score,Country logistics performance,benefit,score (1-5),World Bank LPI 2023

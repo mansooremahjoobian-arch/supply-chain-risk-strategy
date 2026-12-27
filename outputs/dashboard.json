@@ -1,0 +1,1097 @@
+{
+  "criteria": [
+    {
+      "criterion": "landed_cost_eur",
+      "label": "Landed unit cost",
+      "direction": "cost",
+      "unit": "EUR per unit",
+      "source": "Synthetic supplier quote"
+    },
+    {
+      "criterion": "lead_time_days",
+      "label": "Expected lead time",
+      "direction": "cost",
+      "unit": "days",
+      "source": "Synthetic supplier estimate"
+    },
+    {
+      "criterion": "otif_pct",
+      "label": "On-time in-full delivery",
+      "direction": "benefit",
+      "unit": "percent",
+      "source": "Synthetic supplier KPI"
+    },
+    {
+      "criterion": "recovery_days",
+      "label": "Time to recover after disruption",
+      "direction": "cost",
+      "unit": "days",
+      "source": "Synthetic scenario estimate"
+    },
+    {
+      "criterion": "lpi_score",
+      "label": "Country logistics performance",
+      "direction": "benefit",
+      "unit": "score (1-5)",
+      "source": "World Bank LPI 2023"
+    }
+  ],
+  "matrix": [
+    {
+      "supplier": "A",
+      "country": "Austria",
+      "country_code": "AUT",
+      "landed_cost_eur": 118.0,
+      "lead_time_days": 5.0,
+      "otif_pct": 97.0,
+      "recovery_days": 4.0,
+      "lpi_score": 4.0,
+      "lpi_year": 2023
+    },
+    {
+      "supplier": "B",
+      "country": "Germany",
+      "country_code": "DEU",
+      "landed_cost_eur": 110.0,
+      "lead_time_days": 7.0,
+      "otif_pct": 98.0,
+      "recovery_days": 5.0,
+      "lpi_score": 4.0,
+      "lpi_year": 2023
+    },
+    {
+      "supplier": "C",
+      "country": "Czechia",
+      "country_code": "CZE",
+      "landed_cost_eur": 98.0,
+      "lead_time_days": 6.0,
+      "otif_pct": 95.0,
+      "recovery_days": 6.0,
+      "lpi_score": 3.3,
+      "lpi_year": 2023
+    },
+    {
+      "supplier": "D",
+      "country": "Hungary",
+      "country_code": "HUN",
+      "landed_cost_eur": 88.0,
+      "lead_time_days": 9.0,
+      "otif_pct": 91.0,
+      "recovery_days": 10.0,
+      "lpi_score": 3.2,
+      "lpi_year": 2023
+    },
+    {
+      "supplier": "E",
+      "country": "Slovakia",
+      "country_code": "SVK",
+      "landed_cost_eur": 94.0,
+      "lead_time_days": 5.0,
+      "otif_pct": 94.0,
+      "recovery_days": 7.0,
+      "lpi_score": 3.3,
+      "lpi_year": 2023
+    }
+  ],
+  "weights": [
+    {
+      "scenario": "Balanced",
+      "criterion": "landed_cost_eur",
+      "weight": 0.18400551926416747
+    },
+    {
+      "scenario": "Balanced",
+      "criterion": "lead_time_days",
+      "weight": 0.1093441202139102
+    },
+    {
+      "scenario": "Balanced",
+      "criterion": "otif_pct",
+      "weight": 0.31918548449090595
+    },
+    {
+      "scenario": "Balanced",
+      "criterion": "recovery_days",
+      "weight": 0.31918548449090595
+    },
+    {
+      "scenario": "Balanced",
+      "criterion": "lpi_score",
+      "weight": 0.06827939154011041
+    },
+    {
+      "scenario": "Cost pressure",
+      "criterion": "landed_cost_eur",
+      "weight": 0.59207680029181
+    },
+    {
+      "scenario": "Cost pressure",
+      "criterion": "lead_time_days",
+      "weight": 0.13956879065316888
+    },
+    {
+      "scenario": "Cost pressure",
+      "criterion": "otif_pct",
+      "weight": 0.13956879065316888
+    },
+    {
+      "scenario": "Cost pressure",
+      "criterion": "recovery_days",
+      "weight": 0.07967940481342459
+    },
+    {
+      "scenario": "Cost pressure",
+      "criterion": "lpi_score",
+      "weight": 0.049106213588427566
+    },
+    {
+      "scenario": "Disruption response",
+      "criterion": "landed_cost_eur",
+      "weight": 0.08967753976267416
+    },
+    {
+      "scenario": "Disruption response",
+      "criterion": "lead_time_days",
+      "weight": 0.1540354961134671
+    },
+    {
+      "scenario": "Disruption response",
+      "criterion": "otif_pct",
+      "weight": 0.2534363277742448
+    },
+    {
+      "scenario": "Disruption response",
+      "criterion": "recovery_days",
+      "weight": 0.4474574475849102
+    },
+    {
+      "scenario": "Disruption response",
+      "criterion": "lpi_score",
+      "weight": 0.05539318876470378
+    }
+  ],
+  "consistency": [
+    {
+      "scenario": "Balanced",
+      "lambda_max": 5.036356640328396,
+      "ci": 0.009089160082099035,
+      "cr": 0.008115321501874138
+    },
+    {
+      "scenario": "Cost pressure",
+      "lambda_max": 5.045758356586141,
+      "ci": 0.011439589146535312,
+      "cr": 0.010213918880835098
+    },
+    {
+      "scenario": "Disruption response",
+      "lambda_max": 5.034169447392278,
+      "ci": 0.008542361848069557,
+      "cr": 0.007627108792919247
+    }
+  ],
+  "rankings": [
+    {
+      "scenario": "Balanced",
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.024205906729799716,
+      "d_minus": 0.13130895795157058,
+      "score": 0.844349883984438,
+      "rank": 1
+    },
+    {
+      "scenario": "Balanced",
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.031402041701441924,
+      "d_minus": 0.10811992530887973,
+      "score": 0.7749311999083353,
+      "rank": 2
+    },
+    {
+      "scenario": "Balanced",
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.044490091273754986,
+      "d_minus": 0.08948244399640251,
+      "score": 0.6679163293876607,
+      "rank": 3
+    },
+    {
+      "scenario": "Balanced",
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.06443812752588643,
+      "d_minus": 0.07305727690269154,
+      "score": 0.5313434089401959,
+      "rank": 4
+    },
+    {
+      "scenario": "Balanced",
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.13142059666986008,
+      "d_minus": 0.024159257147931143,
+      "score": 0.15528525419637867,
+      "rank": 5
+    },
+    {
+      "scenario": "Cost pressure",
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.022801590267892975,
+      "d_minus": 0.07461641578081951,
+      "score": 0.765940700361991,
+      "rank": 1
+    },
+    {
+      "scenario": "Cost pressure",
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.029939077536849018,
+      "d_minus": 0.06288265871393682,
+      "score": 0.677456178411061,
+      "rank": 2
+    },
+    {
+      "scenario": "Cost pressure",
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.049994812877245554,
+      "d_minus": 0.07773753595422525,
+      "score": 0.6085970912254313,
+      "rank": 3
+    },
+    {
+      "scenario": "Cost pressure",
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.06032147741259504,
+      "d_minus": 0.03921747489565899,
+      "score": 0.39399123645796075,
+      "rank": 4
+    },
+    {
+      "scenario": "Cost pressure",
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.07774031056627155,
+      "d_minus": 0.04993869477123175,
+      "score": 0.39112690954339063,
+      "rank": 5
+    },
+    {
+      "scenario": "Disruption response",
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.011834585459542425,
+      "d_minus": 0.18366434641476523,
+      "score": 0.939464705274445,
+      "rank": 1
+    },
+    {
+      "scenario": "Disruption response",
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.037414750752401596,
+      "d_minus": 0.15065738355048353,
+      "score": 0.8010616995915719,
+      "rank": 2
+    },
+    {
+      "scenario": "Disruption response",
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.0608705365575733,
+      "d_minus": 0.12348365695233693,
+      "score": 0.6698174562853049,
+      "rank": 3
+    },
+    {
+      "scenario": "Disruption response",
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.08958280706921858,
+      "d_minus": 0.09916071852372538,
+      "score": 0.5253728211985483,
+      "rank": 4
+    },
+    {
+      "scenario": "Disruption response",
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.1837146803493847,
+      "d_minus": 0.011774335640497118,
+      "score": 0.060230164753126265,
+      "rank": 5
+    }
+  ],
+  "sensitivity": [
+    {
+      "cost_weight_pct": 0,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.001840784667401285,
+      "d_minus": 0.16091892905104108,
+      "score": 0.9886901701573053,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 0,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.03177336443115379,
+      "d_minus": 0.1322653714946899,
+      "score": 0.8063057225366731,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 0,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.053621910379072914,
+      "d_minus": 0.10786962014873393,
+      "score": 0.6679583740161538,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 0,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.07874650754113593,
+      "d_minus": 0.08634171365521259,
+      "score": 0.5230034767442411,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 0,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.16105574213118454,
+      "d_minus": 0.0,
+      "score": 0.0,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 5,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.006793743738815378,
+      "d_minus": 0.15287298259848905,
+      "score": 0.9574504726522466,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 5,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.030566197178192686,
+      "d_minus": 0.1256642973665405,
+      "score": 0.8043519143476773,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 5,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.050987794193983534,
+      "d_minus": 0.10256955321111037,
+      "score": 0.6679560108610463,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 5,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.07482070308273106,
+      "d_minus": 0.08219258831422921,
+      "score": 0.5234753541114573,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 5,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.15300295502462535,
+      "d_minus": 0.0065648186110240855,
+      "score": 0.04114125591558308,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 10,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.013233746597917838,
+      "d_minus": 0.14482703614593698,
+      "score": 0.9162743194852845,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 10,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.030173480332485198,
+      "d_minus": 0.11909031337579867,
+      "score": 0.7978513102014864,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 10,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.04845776164360427,
+      "d_minus": 0.09747645418672753,
+      "score": 0.6679479081181143,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 10,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.07092048772663305,
+      "d_minus": 0.07841422095383609,
+      "score": 0.5250903935642897,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 10,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.1449501679180661,
+      "d_minus": 0.013129637222048171,
+      "score": 0.08305701800689023,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 15,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.019756512173948255,
+      "d_minus": 0.13678108969338493,
+      "score": 0.8737906296105644,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 15,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.030626560427038804,
+      "d_minus": 0.11254816666026676,
+      "score": 0.786089618956541,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 15,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.04604897168148662,
+      "d_minus": 0.09262447071753403,
+      "score": 0.6679322955798216,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 15,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.06705032705881529,
+      "d_minus": 0.07506262011769048,
+      "score": 0.5281898772000128,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 15,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.13689738081150687,
+      "d_minus": 0.019694455833072257,
+      "score": 0.12576936483460063,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 20,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.026300534724090396,
+      "d_minus": 0.12873514324083288,
+      "score": 0.8303581790377254,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 20,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.031889406933725176,
+      "d_minus": 0.1060437497854073,
+      "score": 0.7688053569406793,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 20,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.043781440645666324,
+      "d_minus": 0.08805347017912003,
+      "score": 0.6679070788476238,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 20,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.06321574129697419,
+      "d_minus": 0.07219724542667416,
+      "score": 0.5331633780001821,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 20,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.12884459370494766,
+      "d_minus": 0.026259274444096342,
+      "score": 0.16930122219042926,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 25,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.03285311415222396,
+      "d_minus": 0.12068919678828084,
+      "score": 0.786032176075857,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 25,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.03387156814137562,
+      "d_minus": 0.09958445606536488,
+      "score": 0.7461967839765389,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 25,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.04167823076584824,
+      "d_minus": 0.08380943995435587,
+      "score": 0.6678699148159593,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 25,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.059423617749840216,
+      "d_minus": 0.06987793623596188,
+      "score": 0.5404261130816324,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 25,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.12079180659838844,
+      "d_minus": 0.03282409305512042,
+      "score": 0.21367640412976394,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 30,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.039409982510238285,
+      "d_minus": 0.11264325033572878,
+      "score": 0.7408145701830531,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 30,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.036455901647119565,
+      "d_minus": 0.09317966989875388,
+      "score": 0.7187816491076362,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 30,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.039765423639215064,
+      "d_minus": 0.07994447085531382,
+      "score": 0.6678184054281957,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 30,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.05568263243555893,
+      "d_minus": 0.06816045858946308,
+      "score": 0.5503775626505601,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 30,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.1127390194918292,
+      "d_minus": 0.03938891166614451,
+      "score": 0.25891965641235215,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 35,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.045969304569982036,
+      "d_minus": 0.10459730388317673,
+      "score": 0.6946912396961967,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 35,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.0395244631112243,
+      "d_minus": 0.0868414523506403,
+      "score": 0.6872221202468777,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 35,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03807172884588828,
+      "d_minus": 0.07651602574105111,
+      "score": 0.6677504591731683,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 35,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.052003822678234744,
+      "d_minus": 0.06709104765008285,
+      "score": 0.5633412040764478,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 35,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.10468623238526997,
+      "d_minus": 0.04595373027716859,
+      "score": 0.30505670251753825,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 40,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03662755492927541,
+      "d_minus": 0.07358514490078831,
+      "score": 0.6676648427472405,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 40,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.04297364758004698,
+      "d_minus": 0.08058551223152924,
+      "score": 0.6522018469081496,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 40,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.052530161174990805,
+      "d_minus": 0.09655135743062467,
+      "score": 0.6476413597988923,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 40,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.048401367760284246,
+      "d_minus": 0.06670088194002004,
+      "score": 0.5794924262009773,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 40,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.09663344527871073,
+      "d_minus": 0.052518548888192684,
+      "score": 0.352114292413842,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 45,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03546339867459104,
+      "d_minus": 0.07121328868217336,
+      "score": 0.667561867983499,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 45,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.046719229137637715,
+      "d_minus": 0.07443259828992271,
+      "score": 0.6143745403628166,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 45,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.0590920411961332,
+      "d_minus": 0.08850541097807263,
+      "score": 0.5996405064879559,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 45,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.044893652543589825,
+      "d_minus": 0.06700182867279308,
+      "score": 0.5987894054740718,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 45,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.08858065817215154,
+      "d_minus": 0.05908336749921675,
+      "score": 0.4001202542771586,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 50,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03460753001418238,
+      "d_minus": 0.06945774974606393,
+      "score": 0.6674440303825262,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 50,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.041504704384733755,
+      "d_minus": 0.06798471046162632,
+      "score": 0.6209249593399069,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 50,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.05069555344281771,
+      "d_minus": 0.06841051502570121,
+      "score": 0.5743663266308121,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 50,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.0656546377768757,
+      "d_minus": 0.08045946452552054,
+      "score": 0.5506618680721349,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 50,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.08052787106559227,
+      "d_minus": 0.06564818611024084,
+      "score": 0.4491035493676887,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 55,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03408318125536015,
+      "d_minus": 0.06836602295467294,
+      "score": 0.6673162908568273,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 55,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.03826609129693009,
+      "d_minus": 0.06962065128060088,
+      "score": 0.645312386093863,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 55,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.05485246292838222,
+      "d_minus": 0.06255705727810423,
+      "score": 0.5328107735053003,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 55,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.07221775557113538,
+      "d_minus": 0.07241351807296849,
+      "score": 0.500676764080481,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 55,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.07247508395903304,
+      "d_minus": 0.0722130047212649,
+      "score": 0.49909433029298206,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 60,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.03521931018556613,
+      "d_minus": 0.07186506613125695,
+      "score": 0.6711069215049149,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 60,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03390573665270501,
+      "d_minus": 0.06797010202645445,
+      "score": 0.6671856929739216,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 60,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.06442229685247383,
+      "d_minus": 0.07877782333228903,
+      "score": 0.5501240029033952,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 60,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.05915189787760814,
+      "d_minus": 0.056924267547610756,
+      "score": 0.49040444555591167,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 60,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.07878126431508967,
+      "d_minus": 0.06436757162041644,
+      "score": 0.4496548728444878,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 65,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.0324184929703794,
+      "d_minus": 0.07466310194798935,
+      "score": 0.6972542947731316,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 65,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03408061522497922,
+      "d_minus": 0.06828209153453138,
+      "score": 0.6670602380118016,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 65,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.0563695097459146,
+      "d_minus": 0.08534264194331309,
+      "score": 0.6022252920869343,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 65,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.06356494425793108,
+      "d_minus": 0.05158448436971684,
+      "score": 0.4479786394470321,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 65,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.08534507381019733,
+      "d_minus": 0.05632162516786439,
+      "score": 0.39756432227298716,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 70,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.029932764201042968,
+      "d_minus": 0.07795516834740843,
+      "score": 0.7225568838516722,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 70,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03460247553192169,
+      "d_minus": 0.06929243002788509,
+      "score": 0.6669473315801526,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 70,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.04831672263935537,
+      "d_minus": 0.09190746055433718,
+      "score": 0.6554323117531362,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 70,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.06806950886617494,
+      "d_minus": 0.04663845828143103,
+      "score": 0.40658429785802724,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 70,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.09190911962087496,
+      "d_minus": 0.04827567871531233,
+      "score": 0.34437170997342337,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 75,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.027846631190885922,
+      "d_minus": 0.08168155341801935,
+      "score": 0.7457583060440698,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 75,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.040263935532796134,
+      "d_minus": 0.09847227916536122,
+      "score": 0.709780639320478,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 75,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.0354559996958912,
+      "d_minus": 0.07097129894544923,
+      "score": 0.6668523945592402,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 75,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.07264856997097821,
+      "d_minus": 0.04222478567582833,
+      "score": 0.36757684528389745,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 75,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.09847335449009958,
+      "d_minus": 0.04022973226276027,
+      "score": 0.29004208345010596,
+      "rank": 5
+    },
+    {
+      "cost_weight_pct": 80,
+      "supplier": "E",
+      "country": "Slovakia",
+      "d_plus": 0.026255517027255183,
+      "d_minus": 0.08578567760774372,
+      "score": 0.765661932534825,
+      "rank": 1
+    },
+    {
+      "cost_weight_pct": 80,
+      "supplier": "D",
+      "country": "Hungary",
+      "d_plus": 0.03221114842623691,
+      "d_minus": 0.10503709777638537,
+      "score": 0.7653073950490926,
+      "rank": 2
+    },
+    {
+      "cost_weight_pct": 80,
+      "supplier": "C",
+      "country": "Czechia",
+      "d_plus": 0.03661800293034141,
+      "d_minus": 0.07327275939143438,
+      "score": 0.666778151714712,
+      "rank": 3
+    },
+    {
+      "cost_weight_pct": 80,
+      "supplier": "B",
+      "country": "Germany",
+      "d_plus": 0.07728888783745978,
+      "d_minus": 0.03852686376013667,
+      "score": 0.3326565102646731,
+      "rank": 4
+    },
+    {
+      "cost_weight_pct": 80,
+      "supplier": "A",
+      "country": "Austria",
+      "d_plus": 0.1050377429727696,
+      "d_minus": 0.03218378581020822,
+      "score": 0.23453889557744514,
+      "rank": 5
+    }
+  ]
+}
